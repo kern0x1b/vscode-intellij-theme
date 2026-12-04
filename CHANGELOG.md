@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- About 76 workbench colour keys per theme taken from IntelliJ: inlay hints, bracket pair colours and
+  `unexpectedBracket`, indent guides, `list.*`, `statusBarItem.*`, `editorActionList.*`, `toolbar.*`,
+  `terminal.find*`, `mergeEditor.*`, `testing.*`, `editorGhostText`, `inlineValues`
+- Explicit TextMate and semantic rules so Java looks the same without and with the Red Hat Java language server
+
+### Fixed
+- Method and function calls are drawn as plain text; only declarations keep the declaration colour
+- Instance fields use the field colour; `static final` and `static` fields use the purple italic of the theme
+- `this` and `super` use the keyword colour
+- Islands Darcula: method declarations are `#FFC66D`, punctuation, operators and types are plain text,
+  `;` and `,` are orange as in IntelliJ
+- Islands High Contrast: `;` and `,` are bold orange as in IntelliJ
+- Islands Light: side bar background is `#FFFFFF`
+- Semantic `keyword` rule removed: it recoloured javadoc tags
+
 ## [1.2.0] - 2026-12-04
 
 Synced with IntelliJ IDEA 2026.3 (build 263.8311.190): theme JSON and editor schemes
