@@ -32,27 +32,26 @@
   "contributes": {
     "themes": [
       {
-        "label": "IntelliJ IDEA Islands Dark",
+        "id": "IntelliJ IDEA Islands Dark",
+        "label": "Islands Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/intellij-islands-dark-theme.json"
       },
       {
-        "label": "IntelliJ IDEA Islands Light",
+        "id": "IntelliJ IDEA Islands Light",
+        "label": "Islands Light",
         "uiTheme": "vs",
         "path": "./themes/intellij-islands-light-theme.json"
       },
       {
-        "label": "IntelliJ IDEA Classic Dark",
-        "uiTheme": "vs-dark",
-        "path": "./themes/intellij-classic-dark-theme.json"
-      },
-      {
-        "label": "IntelliJ IDEA Islands Darcula",
+        "id": "IntelliJ IDEA Islands Darcula",
+        "label": "Islands Darcula",
         "uiTheme": "vs-dark",
         "path": "./themes/intellij-islands-darcula-theme.json"
       },
       {
-        "label": "IntelliJ IDEA Islands High Contrast",
+        "id": "IntelliJ IDEA Islands High Contrast",
+        "label": "High Contrast",
         "uiTheme": "hc-black",
         "path": "./themes/intellij-islands-high-contrast-theme.json"
       }

@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Theme names match IntelliJ IDEA 2026.3: Islands Dark, Islands Light, Islands Darcula, High Contrast;
+  the old labels stay as theme ids, so a saved `workbench.colorTheme` keeps working
+
+### Removed
+- Classic Dark: it duplicated Islands Dark
+
 ### Added
 - About 76 workbench colour keys per theme taken from IntelliJ: inlay hints, bracket pair colours and
   `unexpectedBracket`, indent guides, `list.*`, `statusBarItem.*`, `editorActionList.*`, `toolbar.*`,

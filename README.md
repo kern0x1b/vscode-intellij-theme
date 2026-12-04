@@ -7,7 +7,7 @@ Dark and Light themes for Visual Studio Code inspired by IntelliJ IDEA Islands c
 
 ## Screenshots
 
-### IntelliJ IDEA Islands Dark
+### Islands Dark
 
 A modern dark theme with carefully selected colors for comfortable coding sessions.
 
@@ -15,7 +15,7 @@ A modern dark theme with carefully selected colors for comfortable coding sessio
 
 ![Dark XML](images/dark_xml.png)
 
-### IntelliJ IDEA Islands Light
+### Islands Light
 
 A clean light theme with optimal contrast and readability.
 
@@ -23,21 +23,13 @@ A clean light theme with optimal contrast and readability.
 
 ![Light XML](images/light_xml.png)
 
-### IntelliJ IDEA Classic Dark
-
-A classic dark theme with traditional IntelliJ IDEA styling.
-
-![Classic Java](images/classic_java.png)
-
-![Classic XML](images/classic_xml.png)
-
-### IntelliJ IDEA Islands Darcula
+### Islands Darcula
 
 The Islands UI with the Darcula editor color scheme.
 
-### IntelliJ IDEA Islands High Contrast
+### High Contrast
 
-The Islands High Contrast theme with the high contrast editor scheme.
+The IntelliJ IDEA High Contrast theme with the high contrast editor scheme.
 
 ## Features
 
@@ -60,7 +52,7 @@ The Islands High Contrast theme with the high contrast editor scheme.
 3. Click **Install**
 4. Open Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
 5. Select `Preferences: Color Theme`
-6. Choose **IntelliJ IDEA Islands Dark**, **Islands Light**, **Classic Dark**, **Islands Darcula** or **Islands High Contrast**
+6. Choose **Islands Dark**, **Islands Light**, **Islands Darcula** or **High Contrast** (the names IntelliJ IDEA 2026.3 uses)
 
 ### Manual Installation
 

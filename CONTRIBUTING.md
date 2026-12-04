@@ -30,4 +30,4 @@ restarting.
 
 Open a [GitHub issue](https://github.com/kern0x1b/vscode-intellij-theme/issues)
 with the language/file type affected, a screenshot, and which theme variant
-(Islands Dark/Light, Classic Dark).
+(Islands Dark, Islands Light, Islands Darcula, High Contrast).

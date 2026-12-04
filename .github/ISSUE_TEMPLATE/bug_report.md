@@ -9,7 +9,7 @@ labels: bug
 e.g. Java, Kotlin, JSON
 
 **Theme variant**
-Islands Dark / Islands Light / Classic Dark
+Islands Dark / Islands Light / Islands Darcula / High Contrast
 
 **Screenshot**
 A screenshot showing the issue (attach or paste).
