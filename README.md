@@ -31,6 +31,14 @@ A classic dark theme with traditional IntelliJ IDEA styling.
 
 ![Classic XML](images/classic_xml.png)
 
+### IntelliJ IDEA Islands Darcula
+
+The Islands UI with the Darcula editor color scheme.
+
+### IntelliJ IDEA Islands High Contrast
+
+The Islands High Contrast theme with the high contrast editor scheme.
+
 ## Features
 
 - Authentic IntelliJ IDEA Islands color palette
@@ -52,7 +60,7 @@ A classic dark theme with traditional IntelliJ IDEA styling.
 3. Click **Install**
 4. Open Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
 5. Select `Preferences: Color Theme`
-6. Choose **IntelliJ IDEA Islands Dark**, **IntelliJ IDEA Islands Light**, or **IntelliJ IDEA Classic Dark**
+6. Choose **IntelliJ IDEA Islands Dark**, **Islands Light**, **Classic Dark**, **Islands Darcula** or **Islands High Contrast**
 
 ### Manual Installation
 

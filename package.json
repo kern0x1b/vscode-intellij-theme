@@ -2,7 +2,7 @@
   "name": "vscode-intellij-theme",
   "displayName": "IntelliJ IDEA Islands Theme",
   "description": "Dark and Light themes for Visual Studio Code inspired by IntelliJ IDEA Islands.",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "publisher": "OleksandrHavrysh",
   "author": {
     "name": "kern0x1b",
@@ -45,6 +45,16 @@
         "label": "IntelliJ IDEA Classic Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/intellij-classic-dark-theme.json"
+      },
+      {
+        "label": "IntelliJ IDEA Islands Darcula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/intellij-islands-darcula-theme.json"
+      },
+      {
+        "label": "IntelliJ IDEA Islands High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/intellij-islands-high-contrast-theme.json"
       }
     ]
   },
