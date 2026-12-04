@@ -3,36 +3,36 @@
   "type": "dark",
   "semanticHighlighting": true,
   "semanticTokenColors": {
-    "namespace": "#E8BF6A",
-    "type": "#E8BF6A",
-    "class": "#E8BF6A",
-    "enum": "#E8BF6A",
-    "interface": "#E8BF6A",
-    "struct": "#E8BF6A",
+    "namespace": "#A9B7C6",
+    "type": "#A9B7C6",
+    "class": "#A9B7C6",
+    "enum": "#A9B7C6",
+    "interface": "#A9B7C6",
+    "struct": "#A9B7C6",
     "typeParameter": "#507874",
-    "parameter": "#E8BF6A",
-    "variable": "#E8BF6A",
+    "parameter": "#A9B7C6",
+    "variable": "#A9B7C6",
     "property": "#9876AA",
     "enumMember": {
       "foreground": "#9876AA",
       "italic": true
     },
     "decorator": "#BBB529",
-    "event": "#E8BF6A",
-    "function": "#E8BF6A",
-    "method": "#E8BF6A",
+    "event": "#A9B7C6",
+    "function": "#A9B7C6",
+    "method": "#A9B7C6",
     "macro": "#CC7832",
     "label": "#32B8AF",
     "comment": "#808080",
     "string": "#6A8759",
     "number": "#6897BB",
     "regexp": "#42C3D4",
-    "operator": "#E8BF6A",
+    "operator": "#A9B7C6",
     "variable.readonly": {
       "foreground": "#9876AA",
       "italic": true
     },
-    "variable.defaultLibrary": "#E8BF6A",
+    "variable.defaultLibrary": "#A9B7C6",
     "property.readonly": {
       "foreground": "#9876AA",
       "italic": true
@@ -48,27 +48,27 @@
       "italic": true
     },
     "class.static": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "enum.static": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "interface.static": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "struct.static": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "type.static": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "namespace.static": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "property.static": {
@@ -92,11 +92,11 @@
       "italic": true
     },
     "enum:java": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "enum.static:java": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "enumMember:java": {
@@ -104,7 +104,7 @@
       "italic": true
     },
     "class.static:java": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "*.static:java": {
@@ -116,11 +116,11 @@
       "italic": false
     },
     "method.static:java": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": true
     },
     "variable.readonly:java": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "property.readonly:java": {
@@ -135,17 +135,17 @@
       "foreground": "#9876AA",
       "italic": true
     },
-    "variable.defaultLibrary:java": "#E8BF6A",
-    "class:java": "#E8BF6A",
-    "type:java": "#E8BF6A",
-    "namespace:java": "#E8BF6A",
-    "interface:java": "#E8BF6A",
+    "variable.defaultLibrary:java": "#A9B7C6",
+    "class:java": "#A9B7C6",
+    "type:java": "#A9B7C6",
+    "namespace:java": "#A9B7C6",
+    "interface:java": "#A9B7C6",
     "record:java": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "record.static:java": {
-      "foreground": "#E8BF6A",
+      "foreground": "#A9B7C6",
       "italic": false
     },
     "recordField.static:java": {
@@ -157,16 +157,15 @@
       "foreground": "#FFC66D",
       "italic": false
     },
-    "method:java": "#E8BF6A",
+    "method:java": "#A9B7C6",
     "property:java": "#9876AA",
     "field:java": "#9876AA",
-    "parameter:java": "#E8BF6A",
-    "variable:java": "#E8BF6A",
-    "local:java": "#E8BF6A",
-    "punctuation:java": "#E8BF6A",
+    "parameter:java": "#A9B7C6",
+    "variable:java": "#A9B7C6",
+    "local:java": "#A9B7C6",
+    "punctuation:java": "#A9B7C6",
     "annotation:java": "#BBB529",
     "modifier:java": "#CC7832",
-    "keyword:java": "#CC7832",
     "property.static:java": {
       "foreground": "#9876AA",
       "italic": true
@@ -174,20 +173,20 @@
     "*.deprecated:java": {
       "strikethrough": true
     },
-    "class:kotlin": "#E8BF6A",
-    "interface:kotlin": "#E8BF6A",
-    "enum:kotlin": "#E8BF6A",
+    "class:kotlin": "#A9B7C6",
+    "interface:kotlin": "#A9B7C6",
+    "enum:kotlin": "#A9B7C6",
     "typeParameter:kotlin": "#507874",
-    "parameter:kotlin": "#E8BF6A",
-    "variable:kotlin": "#E8BF6A",
+    "parameter:kotlin": "#A9B7C6",
+    "variable:kotlin": "#A9B7C6",
     "property:kotlin": "#9876AA",
     "enumMember:kotlin": {
       "foreground": "#9876AA",
       "italic": true
     },
-    "function:kotlin": "#E8BF6A",
+    "function:kotlin": "#A9B7C6",
     "function.declaration:kotlin": "#FFC66D",
-    "method:kotlin": "#E8BF6A",
+    "method:kotlin": "#A9B7C6",
     "method.declaration:kotlin": "#FFC66D",
     "keyword:kotlin": "#CC7832",
     "annotation:kotlin": "#BBB529",
@@ -203,20 +202,20 @@
       "foreground": "#FFC66D",
       "italic": true
     },
-    "class:typescript": "#E8BF6A",
-    "interface:typescript": "#E8BF6A",
-    "enum:typescript": "#E8BF6A",
+    "class:typescript": "#A9B7C6",
+    "interface:typescript": "#A9B7C6",
+    "enum:typescript": "#A9B7C6",
     "typeParameter:typescript": "#507874",
-    "parameter:typescript": "#E8BF6A",
-    "variable:typescript": "#E8BF6A",
+    "parameter:typescript": "#A9B7C6",
+    "variable:typescript": "#A9B7C6",
     "property:typescript": "#9876AA",
     "enumMember:typescript": {
       "foreground": "#9876AA",
       "italic": true
     },
-    "function:typescript": "#E8BF6A",
+    "function:typescript": "#A9B7C6",
     "function.declaration:typescript": "#FFC66D",
-    "method:typescript": "#E8BF6A",
+    "method:typescript": "#A9B7C6",
     "method.declaration:typescript": "#FFC66D",
     "keyword:typescript": "#CC7832",
     "variable.readonly:typescript": {
@@ -227,65 +226,65 @@
       "foreground": "#9876AA",
       "italic": false
     },
-    "class:typescriptreact": "#E8BF6A",
-    "interface:typescriptreact": "#E8BF6A",
-    "enum:typescriptreact": "#E8BF6A",
+    "class:typescriptreact": "#A9B7C6",
+    "interface:typescriptreact": "#A9B7C6",
+    "enum:typescriptreact": "#A9B7C6",
     "typeParameter:typescriptreact": "#507874",
-    "parameter:typescriptreact": "#E8BF6A",
-    "variable:typescriptreact": "#E8BF6A",
+    "parameter:typescriptreact": "#A9B7C6",
+    "variable:typescriptreact": "#A9B7C6",
     "property:typescriptreact": "#9876AA",
     "enumMember:typescriptreact": {
       "foreground": "#9876AA",
       "italic": true
     },
-    "function:typescriptreact": "#E8BF6A",
+    "function:typescriptreact": "#A9B7C6",
     "function.declaration:typescriptreact": "#FFC66D",
-    "method:typescriptreact": "#E8BF6A",
+    "method:typescriptreact": "#A9B7C6",
     "method.declaration:typescriptreact": "#FFC66D",
     "keyword:typescriptreact": "#CC7832",
-    "class:javascript": "#E8BF6A",
-    "interface:javascript": "#E8BF6A",
-    "enum:javascript": "#E8BF6A",
+    "class:javascript": "#A9B7C6",
+    "interface:javascript": "#A9B7C6",
+    "enum:javascript": "#A9B7C6",
     "typeParameter:javascript": "#507874",
-    "parameter:javascript": "#E8BF6A",
-    "variable:javascript": "#E8BF6A",
+    "parameter:javascript": "#A9B7C6",
+    "variable:javascript": "#A9B7C6",
     "property:javascript": "#9876AA",
     "enumMember:javascript": {
       "foreground": "#9876AA",
       "italic": true
     },
-    "function:javascript": "#E8BF6A",
+    "function:javascript": "#A9B7C6",
     "function.declaration:javascript": "#FFC66D",
-    "method:javascript": "#E8BF6A",
+    "method:javascript": "#A9B7C6",
     "method.declaration:javascript": "#FFC66D",
     "keyword:javascript": "#CC7832",
     "variable.readonly:javascript": {
       "foreground": "#A9B7C6",
       "italic": false
     },
-    "class:javascriptreact": "#E8BF6A",
-    "interface:javascriptreact": "#E8BF6A",
-    "enum:javascriptreact": "#E8BF6A",
+    "class:javascriptreact": "#A9B7C6",
+    "interface:javascriptreact": "#A9B7C6",
+    "enum:javascriptreact": "#A9B7C6",
     "typeParameter:javascriptreact": "#507874",
-    "parameter:javascriptreact": "#E8BF6A",
-    "variable:javascriptreact": "#E8BF6A",
+    "parameter:javascriptreact": "#A9B7C6",
+    "variable:javascriptreact": "#A9B7C6",
     "property:javascriptreact": "#9876AA",
     "enumMember:javascriptreact": {
       "foreground": "#9876AA",
       "italic": true
     },
-    "function:javascriptreact": "#E8BF6A",
+    "function:javascriptreact": "#A9B7C6",
     "function.declaration:javascriptreact": "#FFC66D",
-    "method:javascriptreact": "#E8BF6A",
+    "method:javascriptreact": "#A9B7C6",
     "method.declaration:javascriptreact": "#FFC66D",
     "keyword:javascriptreact": "#CC7832",
-    "class:python": "#E8BF6A",
-    "function:python": "#E8BF6A",
+    "class:python": "#A9B7C6",
+    "function:python": "#A9B7C6",
     "function.declaration:python": "#FFC66D",
-    "method:python": "#E8BF6A",
+    "method:python": "#A9B7C6",
     "method.declaration:python": "#FFC66D",
-    "parameter:python": "#E8BF6A",
-    "variable:python": "#E8BF6A",
+    "parameter:python": "#A9B7C6",
+    "variable:python": "#A9B7C6",
     "property:python": "#9876AA",
     "decorator:python": "#BBB529",
     "keyword:python": "#CC7832",
@@ -293,93 +292,93 @@
     "selfParameter:python": "#CC7832",
     "clsParameter:python": "#CC7832",
     "magicFunction:python": "#6D9CBE",
-    "class:go": "#E8BF6A",
-    "type:go": "#E8BF6A",
-    "interface:go": "#E8BF6A",
-    "function:go": "#E8BF6A",
+    "class:go": "#A9B7C6",
+    "type:go": "#A9B7C6",
+    "interface:go": "#A9B7C6",
+    "function:go": "#A9B7C6",
     "function.declaration:go": "#FFC66D",
-    "method:go": "#E8BF6A",
+    "method:go": "#A9B7C6",
     "method.declaration:go": "#FFC66D",
-    "parameter:go": "#E8BF6A",
-    "variable:go": "#E8BF6A",
+    "parameter:go": "#A9B7C6",
+    "variable:go": "#A9B7C6",
     "property:go": "#9876AA",
     "keyword:go": "#CC7832",
-    "namespace:go": "#E8BF6A",
-    "class:rust": "#E8BF6A",
-    "struct:rust": "#E8BF6A",
-    "enum:rust": "#E8BF6A",
-    "interface:rust": "#E8BF6A",
+    "namespace:go": "#A9B7C6",
+    "class:rust": "#A9B7C6",
+    "struct:rust": "#A9B7C6",
+    "enum:rust": "#A9B7C6",
+    "interface:rust": "#A9B7C6",
     "typeParameter:rust": "#507874",
-    "function:rust": "#E8BF6A",
+    "function:rust": "#A9B7C6",
     "function.declaration:rust": "#FFC66D",
-    "method:rust": "#E8BF6A",
+    "method:rust": "#A9B7C6",
     "method.declaration:rust": "#FFC66D",
-    "parameter:rust": "#E8BF6A",
-    "variable:rust": "#E8BF6A",
+    "parameter:rust": "#A9B7C6",
+    "variable:rust": "#A9B7C6",
     "property:rust": "#9876AA",
     "keyword:rust": "#CC7832",
     "macro:rust": "#CC7832",
     "lifetime:rust": "#507874",
-    "class:csharp": "#E8BF6A",
-    "struct:csharp": "#E8BF6A",
-    "enum:csharp": "#E8BF6A",
-    "interface:csharp": "#E8BF6A",
+    "class:csharp": "#A9B7C6",
+    "struct:csharp": "#A9B7C6",
+    "enum:csharp": "#A9B7C6",
+    "interface:csharp": "#A9B7C6",
     "typeParameter:csharp": "#507874",
-    "function:csharp": "#E8BF6A",
+    "function:csharp": "#A9B7C6",
     "function.declaration:csharp": "#FFC66D",
-    "method:csharp": "#E8BF6A",
+    "method:csharp": "#A9B7C6",
     "method.declaration:csharp": "#FFC66D",
-    "parameter:csharp": "#E8BF6A",
-    "variable:csharp": "#E8BF6A",
+    "parameter:csharp": "#A9B7C6",
+    "variable:csharp": "#A9B7C6",
     "property:csharp": "#9876AA",
     "keyword:csharp": "#CC7832",
-    "namespace:csharp": "#E8BF6A",
-    "class:cpp": "#E8BF6A",
-    "struct:cpp": "#E8BF6A",
-    "enum:cpp": "#E8BF6A",
+    "namespace:csharp": "#A9B7C6",
+    "class:cpp": "#A9B7C6",
+    "struct:cpp": "#A9B7C6",
+    "enum:cpp": "#A9B7C6",
     "typeParameter:cpp": "#507874",
-    "function:cpp": "#E8BF6A",
+    "function:cpp": "#A9B7C6",
     "function.declaration:cpp": "#FFC66D",
-    "method:cpp": "#E8BF6A",
+    "method:cpp": "#A9B7C6",
     "method.declaration:cpp": "#FFC66D",
-    "parameter:cpp": "#E8BF6A",
-    "variable:cpp": "#E8BF6A",
+    "parameter:cpp": "#A9B7C6",
+    "variable:cpp": "#A9B7C6",
     "property:cpp": "#9876AA",
     "keyword:cpp": "#CC7832",
-    "namespace:cpp": "#E8BF6A",
+    "namespace:cpp": "#A9B7C6",
     "macro:cpp": "#CC7832",
-    "class:c": "#E8BF6A",
-    "struct:c": "#E8BF6A",
-    "enum:c": "#E8BF6A",
-    "function:c": "#E8BF6A",
+    "class:c": "#A9B7C6",
+    "struct:c": "#A9B7C6",
+    "enum:c": "#A9B7C6",
+    "function:c": "#A9B7C6",
     "function.declaration:c": "#FFC66D",
-    "parameter:c": "#E8BF6A",
-    "variable:c": "#E8BF6A",
+    "parameter:c": "#A9B7C6",
+    "variable:c": "#A9B7C6",
     "property:c": "#9876AA",
     "keyword:c": "#CC7832",
     "macro:c": "#CC7832",
-    "class:php": "#E8BF6A",
-    "interface:php": "#E8BF6A",
-    "enum:php": "#E8BF6A",
-    "function:php": "#E8BF6A",
+    "class:php": "#A9B7C6",
+    "interface:php": "#A9B7C6",
+    "enum:php": "#A9B7C6",
+    "function:php": "#A9B7C6",
     "function.declaration:php": "#FFC66D",
-    "method:php": "#E8BF6A",
+    "method:php": "#A9B7C6",
     "method.declaration:php": "#FFC66D",
-    "parameter:php": "#E8BF6A",
+    "parameter:php": "#A9B7C6",
     "variable:php": "#9876AA",
     "property:php": "#9876AA",
     "keyword:php": "#CC7832",
-    "namespace:php": "#E8BF6A",
-    "class:ruby": "#E8BF6A",
-    "function:ruby": "#E8BF6A",
+    "namespace:php": "#A9B7C6",
+    "class:ruby": "#A9B7C6",
+    "function:ruby": "#A9B7C6",
     "function.declaration:ruby": "#FFC66D",
-    "method:ruby": "#E8BF6A",
+    "method:ruby": "#A9B7C6",
     "method.declaration:ruby": "#FFC66D",
-    "parameter:ruby": "#E8BF6A",
-    "variable:ruby": "#E8BF6A",
+    "parameter:ruby": "#A9B7C6",
+    "variable:ruby": "#A9B7C6",
     "property:ruby": "#9876AA",
     "keyword:ruby": "#CC7832",
-    "namespace:ruby": "#E8BF6A",
+    "namespace:ruby": "#A9B7C6",
     "variable.readonly:typescriptreact": {
       "foreground": "#A9B7C6",
       "italic": false
@@ -399,7 +398,8 @@
     "property.readonly:javascriptreact": {
       "foreground": "#9876AA",
       "italic": false
-    }
+    },
+    "class.constructor:java": "#A9B7C6"
   },
   "tokenColors": [
     {
@@ -424,20 +424,6 @@
       "settings": {
         "foreground": "#629755",
         "fontStyle": "italic"
-      }
-    },
-    {
-      "name": "Documentation Tags",
-      "scope": [
-        "keyword.other.documentation",
-        "storage.type.class.jsdoc",
-        "storage.type.class.doc",
-        "punctuation.definition.block.tag.jsdoc",
-        "keyword.other.documentation.javadoc"
-      ],
-      "settings": {
-        "foreground": "#629755",
-        "fontStyle": "bold italic"
       }
     },
     {
@@ -726,18 +712,6 @@
       ],
       "settings": {
         "foreground": "#AE8ABE"
-      }
-    },
-    {
-      "name": "TODO Comments",
-      "scope": [
-        "comment.line.todo",
-        "keyword.other.todo",
-        "punctuation.definition.tag.todo"
-      ],
-      "settings": {
-        "foreground": "#A8C023",
-        "fontStyle": "italic"
       }
     },
     {
@@ -3316,7 +3290,7 @@
         "meta.method.identifier.java"
       ],
       "settings": {
-        "foreground": "#6D9CBE"
+        "foreground": "#FFC66D"
       }
     },
     {
@@ -3510,6 +3484,68 @@
       "settings": {
         "foreground": "#CC7832"
       }
+    },
+    {
+      "name": "IntelliJ parity - javadoc tags",
+      "scope": [
+        "keyword.other.documentation",
+        "keyword.other.documentation.javadoc",
+        "keyword.other.documentation.javadoc.java",
+        "storage.type.class.jsdoc",
+        "storage.type.class.doc",
+        "punctuation.definition.block.tag.jsdoc"
+      ],
+      "settings": {
+        "foreground": "#629755",
+        "fontStyle": "bold italic underline"
+      }
+    },
+    {
+      "name": "IntelliJ parity - TODO",
+      "scope": [
+        "keyword.other.todo"
+      ],
+      "settings": {
+        "foreground": "#A8C023",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "IntelliJ parity - constructor is plain text",
+      "scope": [
+        "entity.name.function.constructor.java"
+      ],
+      "settings": {
+        "foreground": "#A9B7C6"
+      }
+    },
+    {
+      "name": "IntelliJ parity - lambda arrow is plain text",
+      "scope": [
+        "storage.type.function.arrow.java"
+      ],
+      "settings": {
+        "foreground": "#A9B7C6"
+      }
+    },
+    {
+      "name": "IntelliJ parity - type bound is plain text",
+      "scope": [
+        "entity.other.inherited-class.java"
+      ],
+      "settings": {
+        "foreground": "#A9B7C6"
+      }
+    },
+    {
+      "name": "IntelliJ parity - javadoc tag values",
+      "scope": [
+        "comment.block.javadoc.java variable.parameter.java"
+      ],
+      "settings": {
+        "foreground": "#8A653B",
+        "fontStyle": "italic"
+      }
     }
   ],
   "colors": {
@@ -3527,7 +3563,7 @@
     "sideBar.background": "#2B2B2B",
     "sideBar.foreground": "#BBBBBB",
     "sideBarSectionHeader.background": "#00000000",
-    "sideBarSectionHeader.foreground": "#E8BF6A",
+    "sideBarSectionHeader.foreground": "#BBBBBB",
     "sideBarSectionHeader.border": "#3C3F41",
     "sideBarTitle.foreground": "#BBBBBB",
     "sideBar.border": "#3C3F41",
@@ -3839,6 +3875,9 @@
     "editorBracketPairGuide.background6": "#00000000",
     "editorBracketPairGuide.activeBackground6": "#00000000",
     "settings.headerBorder": "#3C3F41",
-    "settings.sashBorder": "#3C3F41"
+    "settings.sashBorder": "#3C3F41",
+    "list.warningForeground": "#BBBBBB",
+    "list.errorForeground": "#BBBBBB",
+    "editorUnnecessaryCode.opacity": "#00000087"
   }
 }

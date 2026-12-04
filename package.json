@@ -2,7 +2,7 @@
   "name": "vscode-intellij-theme",
   "displayName": "IntelliJ IDEA Islands Theme",
   "description": "Dark and Light themes for Visual Studio Code inspired by IntelliJ IDEA Islands.",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "publisher": "OleksandrHavrysh",
   "author": {
     "name": "kern0x1b",
@@ -54,6 +54,54 @@
         "label": "High Contrast",
         "uiTheme": "hc-black",
         "path": "./themes/intellij-islands-high-contrast-theme.json"
+      }
+    ],
+    "grammars": [
+      {
+        "scopeName": "intellij.todo.injection",
+        "path": "./grammars/intellij-todo.injection.json",
+        "injectTo": [
+          "source.java",
+          "source.ts",
+          "source.tsx",
+          "source.js",
+          "source.js.jsx",
+          "source.kotlin",
+          "source.groovy",
+          "source.python",
+          "source.go",
+          "source.rust",
+          "source.cs",
+          "source.cpp",
+          "source.c",
+          "source.php",
+          "source.ruby",
+          "source.css",
+          "source.scss",
+          "source.sql",
+          "source.shell",
+          "source.yaml",
+          "source.toml",
+          "source.dockerfile",
+          "source.ini",
+          "source.properties",
+          "text.html.basic",
+          "text.xml"
+        ]
+      },
+      {
+        "scopeName": "intellij.java.constructor.injection",
+        "path": "./grammars/intellij-java-constructor.injection.json",
+        "injectTo": [
+          "source.java"
+        ]
+      },
+      {
+        "scopeName": "intellij.java.generics.injection",
+        "path": "./grammars/intellij-java-generics.injection.json",
+        "injectTo": [
+          "source.java"
+        ]
       }
     ]
   },

@@ -1,0 +1,14 @@
+{
+  "scopeName": "intellij.java.generics.injection",
+  "injectionSelector": "L:source.java - comment - string",
+  "patterns": [
+    {
+      "name": "entity.name.type.parameter.java",
+      "match": "(?<=<|, )[A-Z][\\w$]*(?=\\s+extends\\b)"
+    },
+    {
+      "name": "entity.other.inherited-class.java",
+      "match": "(?<=\\bextends |\\bsuper )[A-Z][\\w$]*"
+    }
+  ]
+}

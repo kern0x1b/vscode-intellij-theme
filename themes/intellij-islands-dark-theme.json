@@ -166,7 +166,6 @@
     "punctuation:java": "#BCBEC4",
     "annotation:java": "#B3AE60",
     "modifier:java": "#CF8E6D",
-    "keyword:java": "#CF8E6D",
     "property.static:java": {
       "foreground": "#C77DBB",
       "italic": true
@@ -399,7 +398,8 @@
     "property.readonly:javascriptreact": {
       "foreground": "#C77DBB",
       "italic": false
-    }
+    },
+    "class.constructor:java": "#BCBEC4"
   },
   "tokenColors": [
     {
@@ -424,19 +424,6 @@
       "settings": {
         "foreground": "#5F826B",
         "fontStyle": "italic"
-      }
-    },
-    {
-      "name": "Documentation Tags",
-      "scope": [
-        "keyword.other.documentation",
-        "storage.type.class.jsdoc",
-        "storage.type.class.doc",
-        "punctuation.definition.block.tag.jsdoc",
-        "keyword.other.documentation.javadoc"
-      ],
-      "settings": {
-        "foreground": "#67A37C"
       }
     },
     {
@@ -724,18 +711,6 @@
       ],
       "settings": {
         "foreground": "#B189F5"
-      }
-    },
-    {
-      "name": "TODO Comments",
-      "scope": [
-        "comment.line.todo",
-        "keyword.other.todo",
-        "punctuation.definition.tag.todo"
-      ],
-      "settings": {
-        "foreground": "#8BB33D",
-        "fontStyle": "italic"
       }
     },
     {
@@ -3493,6 +3468,68 @@
       "settings": {
         "foreground": "#6AAB73"
       }
+    },
+    {
+      "name": "IntelliJ parity - javadoc tags",
+      "scope": [
+        "keyword.other.documentation",
+        "keyword.other.documentation.javadoc",
+        "keyword.other.documentation.javadoc.java",
+        "storage.type.class.jsdoc",
+        "storage.type.class.doc",
+        "punctuation.definition.block.tag.jsdoc"
+      ],
+      "settings": {
+        "foreground": "#67A37C",
+        "fontStyle": "italic underline"
+      }
+    },
+    {
+      "name": "IntelliJ parity - TODO",
+      "scope": [
+        "keyword.other.todo"
+      ],
+      "settings": {
+        "foreground": "#8BB33D",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "IntelliJ parity - constructor is plain text",
+      "scope": [
+        "entity.name.function.constructor.java"
+      ],
+      "settings": {
+        "foreground": "#BCBEC4"
+      }
+    },
+    {
+      "name": "IntelliJ parity - lambda arrow is plain text",
+      "scope": [
+        "storage.type.function.arrow.java"
+      ],
+      "settings": {
+        "foreground": "#BCBEC4"
+      }
+    },
+    {
+      "name": "IntelliJ parity - type bound is plain text",
+      "scope": [
+        "entity.other.inherited-class.java"
+      ],
+      "settings": {
+        "foreground": "#BCBEC4"
+      }
+    },
+    {
+      "name": "IntelliJ parity - javadoc tag values",
+      "scope": [
+        "comment.block.javadoc.java variable.parameter.java"
+      ],
+      "settings": {
+        "foreground": "#ABADB3",
+        "fontStyle": "italic"
+      }
     }
   ],
   "colors": {
@@ -3822,6 +3859,9 @@
     "editorBracketPairGuide.background6": "#00000000",
     "editorBracketPairGuide.activeBackground6": "#00000000",
     "settings.headerBorder": "#26282C",
-    "settings.sashBorder": "#26282C"
+    "settings.sashBorder": "#26282C",
+    "list.warningForeground": "#D1D3D9",
+    "list.errorForeground": "#D1D3D9",
+    "editorUnnecessaryCode.opacity": "#0000008A"
   }
 }

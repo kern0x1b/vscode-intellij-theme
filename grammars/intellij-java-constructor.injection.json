@@ -1,0 +1,10 @@
+{
+  "scopeName": "intellij.java.constructor.injection",
+  "injectionSelector": "L:source.java meta.method.java - meta.method.body.java - meta.declaration.annotation - comment - string",
+  "patterns": [
+    {
+      "name": "entity.name.function.constructor.java",
+      "match": "\\b[A-Z][\\w$]*(?=\\s*\\()"
+    }
+  ]
+}

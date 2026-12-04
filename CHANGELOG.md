@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [2.0.0] - 2026-12-04
 
 ### Changed
 - Theme names match IntelliJ IDEA 2026.3: Islands Dark, Islands Light, Islands Darcula, High Contrast;
@@ -15,12 +15,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Classic Dark: it duplicated Islands Dark
 
 ### Added
+- Grammar injections (`contributes.grammars`): `TODO` and `FIXME` comments get their own scope and are
+  coloured italic with the IntelliJ `TODO_DEFAULT_ATTRIBUTES` colour in every theme; Java constructors and
+  type-parameter bounds (`<T extends Order>`) get their own scopes so they can be drawn as in IntelliJ
 - About 76 workbench colour keys per theme taken from IntelliJ: inlay hints, bracket pair colours and
   `unexpectedBracket`, indent guides, `list.*`, `statusBarItem.*`, `editorActionList.*`, `toolbar.*`,
   `terminal.find*`, `mergeEditor.*`, `testing.*`, `editorGhostText`, `inlineValues`
 - Explicit TextMate and semantic rules so Java looks the same without and with the Red Hat Java language server
 
 ### Fixed
+- Java without the Red Hat language server: method declarations use the IntelliJ colour (Islands Darcula
+  `#FFC66D`, High Contrast `#FFCF40`); constructors and `extends` bounds are plain text; the type
+  parameter in `<T extends ...>` is the type-parameter colour
+- Lambda arrow `->` is plain text in all themes
+- Javadoc tags (`@param`, `@see`) are underlined as in IntelliJ, bold only in Islands Darcula and
+  High Contrast; `@param <T>` values use the IntelliJ tag-value colour
+- Red Hat Java no longer recolours Javadoc tags (semantic `keyword:java` rule removed); Islands Darcula
+  semantic types, variables and parameters are plain text instead of `#E8BF6A`
+- Explorer and tabs no longer tint file names yellow or red for warnings and errors
+  (`list.warningForeground`, `list.errorForeground`); the problem count badge stays
+- `editorUnnecessaryCode.opacity` is set per theme to the IntelliJ unused-code grey
+- Islands Darcula: side bar section headers (WORKSPACE, OUTLINE, TIMELINE) are plain text
 - Method and function calls are drawn as plain text; only declarations keep the declaration colour
 - Instance fields use the field colour; `static final` and `static` fields use the purple italic of the theme
 - `this` and `super` use the keyword colour
@@ -28,7 +43,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `;` and `,` are orange as in IntelliJ
 - Islands High Contrast: `;` and `,` are bold orange as in IntelliJ
 - Islands Light: side bar background is `#FFFFFF`
-- Semantic `keyword` rule removed: it recoloured javadoc tags
 
 ## [1.2.0] - 2026-12-04
 

@@ -1,0 +1,10 @@
+{
+  "scopeName": "intellij.todo.injection",
+  "injectionSelector": "L:comment",
+  "patterns": [
+    {
+      "name": "keyword.other.todo.intellij",
+      "match": "(?i:\\b(?:todo|fixme)\\b)(?:(?!\\*/).)*"
+    }
+  ]
+}
