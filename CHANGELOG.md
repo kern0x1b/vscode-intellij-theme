@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.1] - 2026-12-04
+
+### Changed
+- README screenshots are retaken with the Red Hat Java extension fully loaded, for all four themes;
+  the old `dark_*.png` and `light_*.png` files are replaced by `islands-*_*.png` and `high-contrast_java.png`
+
+### Added
+- README section with the Red Hat Java settings used for the screenshots
+
 ## [2.0.0] - 2026-12-04
 
 ### Changed

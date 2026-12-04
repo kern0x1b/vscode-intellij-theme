@@ -7,29 +7,37 @@ Dark and Light themes for Visual Studio Code inspired by IntelliJ IDEA Islands c
 
 ## Screenshots
 
+All screenshots were taken with the Red Hat Java extension (`redhat.java`) fully loaded, so they show
+semantic highlighting (for example the italic `MAX_ITEMS` constant and the purple `repository` field) and the
+`0 references` code lens.
+
 ### Islands Dark
 
 A modern dark theme with carefully selected colors for comfortable coding sessions.
 
-![Dark Java](images/dark_java.png)
+![Islands Dark Java](images/islands-dark_java.png)
 
-![Dark XML](images/dark_xml.png)
+![Islands Dark XML](images/islands-dark_xml.png)
 
 ### Islands Light
 
 A clean light theme with optimal contrast and readability.
 
-![Light Java](images/light_java.png)
+![Islands Light Java](images/islands-light_java.png)
 
-![Light XML](images/light_xml.png)
+![Islands Light XML](images/islands-light_xml.png)
 
 ### Islands Darcula
 
 The Islands UI with the Darcula editor color scheme.
 
+![Islands Darcula Java](images/islands-darcula_java.png)
+
 ### High Contrast
 
 The IntelliJ IDEA High Contrast theme with the high contrast editor scheme.
+
+![High Contrast Java](images/high-contrast_java.png)
 
 ## Features
 
@@ -77,6 +85,20 @@ For the best experience, add these settings to your `settings.json`:
   "editor.semanticHighlighting.enabled": true
 }
 ```
+
+### Red Hat Java
+
+The screenshots above were taken with these settings and the Red Hat Java extension (`redhat.java`):
+
+```json
+{
+  "editor.semanticHighlighting.enabled": true,
+  "java.referencesCodeLens.enabled": true
+}
+```
+
+`java.referencesCodeLens.enabled` shows the `N references` line above declarations, like the usages hints in
+IntelliJ IDEA.
 
 ## Contributing
 
